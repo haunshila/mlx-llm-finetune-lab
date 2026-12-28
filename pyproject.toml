@@ -1,0 +1,28 @@
+[project]
+name = "mlx-llm-finetune-lab"
+version = "0.1.0"
+description = "Add your description here"
+authors = [
+    { name = "haunshila-code", email = "haunshila+code@gmail.com" }
+]
+requires-python = ">=3.11"
+dependencies = [
+    "mlx-lm[train]>=0.32.2 ; platform_machine == 'arm64' and sys_platform == 'darwin'",
+    "openai>=3.76.1",
+    "pydantic>=2.14.4",
+    "pyyaml>=6.0.5",
+    "tabulate>=0.10.0",
+]
+
+[project.scripts]
+mlx-llm-finetune-lab = "mlx_llm_finetune_lab:main"
+
+[build-system]
+requires = ["uv_build>=0.14.0,<0.15.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+    "ruff>=0.17.8",
+]

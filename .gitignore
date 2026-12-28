@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+adapters/*/adapters.safetensors
+adapters/*/*.safetensors
+.DS_Store
