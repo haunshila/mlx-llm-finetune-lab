@@ -1,5 +1,7 @@
 # mlx-llm-finetune-lab
 
+> **Live Sprint Board:** [AI Architect 3-Day Sprint](https://github.com/users/haunshila/projects/2)
+
 Independent Apple Silicon (MLX) QLoRA/DoRA fine-tuning, dataset versioning, and held-out model evaluation lab (Day 2).
 Decoupled from `enterprise-rag-finetune-platform` so models can be evaluated, upgraded, or rolled back without rebuilding the RAG index.
 
