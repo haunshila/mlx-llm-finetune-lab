@@ -26,3 +26,13 @@ dev = [
     "pytest>=9.2.0",
     "ruff>=0.17.8",
 ]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+markers = [
+    "hardware: tests requiring local Apple Silicon GPU",
+]
+
+[tool.ruff.lint.isort]
+known-first-party = ["scripts"]
