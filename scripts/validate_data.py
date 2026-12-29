@@ -27,7 +27,7 @@ def validate_row(row: dict, split_name: str, line_num: int) -> None:
     if not isinstance(parsed["answer"], str) or not parsed["answer"].strip():
         raise ValueError(f"{split_name}:{line_num}: answer must be a non-empty string")
     if not isinstance(parsed["citations"], list):
-        raise ValueError(f"{split_name}:{line_num}: citations must be a list")
+        raise TypeError(f"{split_name}:{line_num}: citations must be a list")
     if parsed["confidence"] not in VALID_CONFIDENCE:
         raise ValueError(f"{split_name}:{line_num}: invalid confidence {parsed['confidence']}")
 
